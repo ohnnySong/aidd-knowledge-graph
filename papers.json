@@ -1,6 +1,51 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "papers": [
+    {
+     "title_zh": "BioGCD：面向化合物与组合发现的知识引导多模态框架",
+     "title_en": "BioGCD: A Biology-Guided Multimodal Framework for Compound and Combination Discovery",
+     "authors": "Wen, J.; Xu, Z.; Yue, S.; Weng, C.; Lin, A.; Zhuang, S.; Wang, J.; Fan, X.; Zhang, X.; Wang, H.; Guo, K.; Wu, P.; Dong, Y.; Liu, H.; Li, Z.; Hu, W.; Yang, Y.; Pian, C.",
+     "source": "bioRxiv",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.756733",
+     "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.20.756733v1.full.pdf",
+     "text_type": "abstract",
+     "intro_zh": "摘要\n\n基于表型的转录组筛选通过捕捉化合物如何重塑细胞状态，为治疗发现提供了强有力的方法。然而，现有的扰动模型缺乏生物学约束，限制了其泛化能力、机制可解释性以及对实验验证候选物进行优先级排序的能力。在此，我们开发了 BioGCD，一个生物学知识引导的多模态框架，该框架整合了四个基因水平先验图和一个化合物感知的通路水平先验，并结合细胞状态、分子结构和剂量信息，以学习具有生物学信息的扰动模式。BioGCD 在预测多种细胞背景下化合物诱导的转录组响应方面优于现有模型，预测响应与观测响应之间的皮尔逊相关系数达到 0.912。除预测之外，该模型通过将预测活性归因于特定分子子结构并推断与化合物响应相关的潜在通路，实现了对化合物效应的机制解释。前 30 个候选物中获得文献证据或实验验证支持的比例因细胞系而异，在黑色素瘤细胞系和肝癌细胞系中达到 70%，在乳腺癌细胞系中为 30%。对于此前未表征的药剂，对前 50 个候选物进行实验筛选，鉴定出 Z6412951658 为抗黑色素瘤命中物。此外，基于 BioGCD 预测的模型在黑色素瘤细胞中正确地将随机选取的 10 个化合物组合中的 8 个分类为协同或非协同。总体而言，BioGCD 建立了一个具有生物学基础的 AI 框架，用于学习可泛化的扰动表征，通过准确预测和生物学洞见实现系统性治疗发现。",
+     "related_nodes": [
+      5,
+      54
+     ]
+    },
+    {
+     "title_zh": "Distill-Mol：基于跨模态融合与分层几何蒸馏的统一分子表征学习",
+     "title_en": "Distill-Mol: Learning unified molecular representations via cross-modal fusion and hierarchical geometric distillation",
+     "authors": "Liu, Z.; Wu, Z.; Chen, Z.; Gao, X.; Yu, B.",
+     "source": "bioRxiv",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767226",
+     "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.17.767226v1.full.pdf",
+     "text_type": "abstract",
+     "intro_zh": "摘要\n\n分子表征学习旨在将分子结构与药物发现和材料设计中的下游任务相关联。分子包含多层次信息，包括语义、拓扑和几何特征。然而，现有方法往往依赖单模态表征或浅层融合策略，限制了其捕捉复杂结构-性质关系的能力。为解决这一问题，本文提出 Distill-Mol，一个多模态分子表征学习框架，将分子表征学习表述为语言-结构-物理（LSP）协同建模问题。Distill-Mol 在共享表征空间中对齐 SMILES 语义、分子拓扑和三维几何信息，并将从使用构象角噪声训练的教师模型中获得的知识迁移至使用坐标高斯噪声训练的学生模型，从而增强几何一致性和结构可解释性。在融合阶段，跨模态交互和自适应门控将互补的语义、拓扑和几何信息整合为任务自适应的分子表征。在 MoleculeNet 和 QM9 上的实验结果表明，Distill-Mol 在多种分子预测任务中取得了具有竞争力的性能。在 DTA 和 DTI 基准上的额外实验进一步评估了其在生物医学相互作用预测中的适用性。消融研究、扰动验证和可解释性分析表明，Distill-Mol 学习到了与任务相关的多模态表征，提升了预测性能、鲁棒性和结构可解释性。",
+     "related_nodes": [
+      26
+     ]
+    },
+    {
+     "title_zh": "TW-GMProt：用于抗菌肽活性预测的可信加权半监督门控调制蛋白质语言模型",
+     "title_en": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
+     "authors": "Bist, P. S.; Rajapakse, J. C.",
+     "source": "bioRxiv",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768079",
+     "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.22.768079v1.full.pdf",
+     "text_type": "abstract",
+     "intro_zh": "摘要\n\n抗生素耐药性构成重大全球健康威胁，凸显了加快抗菌药物发现方法的必要性。抗菌肽（AMPs）是有前景的治疗候选物，但实验活性筛选仍然成本高昂且耗时。我们提出 TW-GMProt，一种用于定量 AMP 活性预测的信任加权半监督门控调制蛋白质语言模型。它通过门控调制策略将预训练蛋白质语言模型表征与卷积神经网络相结合，并辅以生物物理先验。为解决实验数据稀缺的问题，该框架进一步采用信任加权半监督学习，通过伪标签利用大量未标注抗菌肽。对于针对大肠杆菌的最小抑菌浓度（MIC）预测，TW-GMProt 取得了 RMSE 为 0.434、Kendalls{tau} 为 0.582、R2 为 0.622、Pearsons r 为 0.792 的结果。与 MSCMamba 相比，这些结果对应于 RMSE 显著降低超过 17%（p = 1.95 x 10-3）、Kendalls{tau} 提高超过 25%、R2 提高超过 30%、Pearson 相关性提高超过 15%。对于金黄色葡萄球菌也观察到了可比的预测性能，支持该框架在革兰氏阴性和革兰氏阳性细菌中的适用性。这些结果表明，将门控多模态表征学习与信任加权半监督训练相结合，为 AMP 活性预测提供了一种有效策略。",
+     "related_nodes": [
+      2
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "papers": [
     {
@@ -934,5 +979,5 @@
    ]
   }
  ],
- "updated": "2026-11-29 11:56"
+ "updated": "2026-11-30 12:32"
 }
