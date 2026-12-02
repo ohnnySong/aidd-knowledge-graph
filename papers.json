@@ -1,6 +1,51 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "papers": [
+    {
+     "title_zh": "面向中枢神经系统与对接约束下低数据从头分子生成的双环主动学习",
+     "title_en": "Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints",
+     "authors": "Shahzeb Khan, Chiara Pallara, Barbara Monti, Isaac Filella-Merce, Victor Guallar et al.",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.01907v1",
+     "pdf": "https://arxiv.org/pdf/2612.01907v1",
+     "text_type": "introduction",
+     "intro_zh": "在广阔的类药化学空间（10^60 − 10^100）中发现具有最佳药代动力学和生物学特征的小分子，是计算药物发现中的核心挑战。生成模型，尤其是基于 Transformer 的语言模型，将 SMILES 解释为分子语言，从而能够生成具有特定性质的分子 Schneider et al. (2020); Bagal et al. (2022); Irwin et al. (2022)。然而，生成模型通常局限于优化单一性质，限制了多性质优化，例如血脑屏障（BBB）通透性和靶点亲和力。此外，大型预训练模型在稀缺种子数据上微调时，会表现出强烈的偏倚，限制其探索能力。为应对这些挑战，我们在 Filella-Merce et al. (2023) 工作的基础上，引入了一种基于反馈的主动学习（AL）流程，使用在 ChEMBL（Gaulton et al., 2012）上预训练的轻量级仅解码器 Transformer。我们并非简单微调，而是迭代扩展训练集，引导生成器朝向具有所需药理学特征的化学空间。我们的双环主动学习使用内环优化 QED（Bickerton et al., 2012）、SA（Ertl and Schuffenhauer, 2016）和 BBB 通透性（Gupta et al., 2019），外环基于 Glide 对接评分选择候选分子。这种分层选择方法能够逐步采样所需的化学空间。我们在 SIK3（Moriguchi et al., 2003）上测试了该方法，SIK3 是一种脑内表达的激酶，与神经退行性疾病和昼夜节律调控相关（Hayasaka et al., 2017; Lananna et al., 2018; Kang et al., 2009）。尽管 SIK 抑制剂具有临床研究价值（Öster et al., 2024; Temal-Laib et al., 2024），但目前尚无针对中枢神经系统（CNS）靶点的 BBB 通透性 SIK3 抑制剂。我们进行了两项对照比较：（1）消融实验，表明训练语料扩展而非仅微调有助于有效探索；（2）与采用温度解码设置的仅解码器模型相比，采用束搜索解码设置的 Chemformer 编码器-解码器模型在面临稀疏种子数据时难以实现有效偏移。所有指标均为计算指标；合成和实验验证正在进行中。",
+     "related_nodes": [
+      22,
+      29
+     ]
+    },
+    {
+     "title_zh": "对比双编码器实现跨人群HLA多样性的超快速全蛋白质组抗原呈递预测",
+     "title_en": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
+     "authors": "Zeng, B.; Yang, N.; Wang, S.; Choi, J. W.; Kim, D.; Liu, B.; Baker, D.; Yu, B.; Liu, R.",
+     "source": "bioRxiv",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770000",
+     "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.29.770000v1.full.pdf",
+     "text_type": "abstract",
+     "intro_zh": "摘要\n\n几乎所有人类细胞都会通过人类白细胞抗原I类（HLA-I）在细胞表面展示短肽，以供T细胞识别；HLA-I是人类基因组中多态性最高的基因。预测在群体规模的HLA多样性背景下、蛋白质组范围内哪些肽会被呈递仍然具有挑战性，因为现有模型会反复评估肽-HLA对，而且许多等位基因的实验数据有限。在这里，我们使用从ESM-2蛋白质语言模型微调得到的编码器开发了EPIC，这是一种对比双编码器框架，可学习可复用的肽和HLA表示，并通过嵌入相似度对其兼容性进行评分。EPIC在实现最先进准确率的同时，将大规模筛选时间缩短了100-1000倍。学习得到的HLA表示空间重现了既有的超型、经典结合基序以及跨超型关系，从而能够对未见过的和罕见的HLA等位基因实现零样本泛化。在HIV蛋白质组和覆盖全球人群的795个HLA等位基因中，EPIC识别出具有人群分层覆盖度的保守表位，可用于公平的疫苗设计。通过扫描350万个肿瘤体细胞突变，EPIC揭示了支配点突变如何在不同HLA等位基因间重塑抗原呈递的位置原则，并依据HLA单倍型对可能受益于新抗原疫苗的患者进行分层。通过扫描人类蛋白质组，EPIC为靶向肿瘤抗原WT1和MART1的人工智能（AI）设计的从头pMHC结合物提名了交叉反应性自身抗原。我们在混合T细胞活性筛选中对这些自身抗原进行了实验验证，以发现由重要健康组织呈递的脱靶自身抗原。总之，EPIC为蛋白质组范围和群体规模的抗原呈递分析建立了一个超快速、可扩展且可解释的基础，促进了癌症和传染病的疫苗设计、患者分层以及免疫治疗的安全性评估。",
+     "related_nodes": [
+      2
+     ]
+    },
+    {
+     "title_zh": "手性感知等变分子扩散的学习手性标架",
+     "title_en": "Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion",
+     "authors": "Chengyi Zhang, Xuanxi Zhang, Weizhou Wang",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02346v1",
+     "pdf": "https://arxiv.org/pdf/2612.02346v1",
+     "text_type": "introduction",
+     "intro_zh": "基于扩散和流（flow）的模型在分子生成中已展现出强劲效果。分子几何在平移和 proper rotation 下保持不变，这推动了用于坐标建模的等变（equivariant）架构。例如，EDM [15] 使用 EGNN [39]，相对于其非等变基线提升了分子稳定性和有效性。这些在稳定性和有效性上的改进，仍未回答模型能在多大程度上复现分子内立体中心（stereocenter）的相对构型以及镜像相关形式之间的对映体比例（enantiomeric ratio）。这些要求对等变图神经网络提出了两个不同的挑战。第一，正确获得相距较远的立体中心的相对构型需要跨分子图进行通信。全连接消息传递提供了所有原子对之间的直接交互，但在 EGNN [39, 52] 等骨干网络中会带来二次方代价。稀疏局部图通过限制交互（例如通过距离截断 [30, 41]）降低了这一代价，但可能限制全局通信并加剧过挤压（oversquashing）[4]。在我们的实验中，稀疏等变去噪器会产生非对映体错误（diastereomeric errors），即一些相距较远的立体中心相对于其他立体中心发生反转。∗同等贡献。†通讯作者。1 arXiv:2612.02346v1 [cs.LG] 1 Dec 2026 第二，反射对称性约束了对映体比例。一个 O(3)-等变去噪器、一个反射不变的先验与条件化，以及一个等变采样器，共同为镜像相关事件分配相等的概率 [8]。在 proper rotation 下不变的分子分布可以具有不相等的对映体种群。因此，对这类分布建模需要一个能够对手性（handedness）作出响应的生成过程。我们提出学习手性标架（learned handed frames, LHF），它在不改变架构的情况下，以学习到的右手正交参考标架对标准等变去噪骨干网络进行条件化。该标架由三个有序辅助节点表示，这些节点与每个原子相连，从而在保持原子与标架联合 proper rotation 下等变性的同时，实现反射敏感预测。辅助隐藏状态聚合并重新分配原子特征，在原子之间创建两跳通信路径。编码器与去噪器联合从干净构象中学习该标架，保留基础扩散目标和加权，而生成时使用单位标架且不评估编码器。我们在 Chignolin 上测试 LHF，这是一种具有九个 α-碳立体中心的十残基肽，在反射其 30% 的分子动力学快照后，将天然全-L 肽转变为其全-D 对映体。当所有九个立体中心共享一种构型（全 L 或全 D）时，生成的构象是纯手性的（homochiral）；任何混合都是异手性非对映体（heterochiral diastereomer）。因此，一个好的模型必须生成纯手性样本，并且还要复现 L 与 D 之间 70:30 的对映体比例。我们的贡献如下。• 一个即插即用的标架条件化模块。LHF 通过三个辅助节点向等变骨干网络提供一个学习到的右手标架。骨干网络、其边规则和扩散目标保持不变。LHF 增加三个节点、6N + 6 条有向边，以及一个仅在训练期间使用的线性时间编码器。我们在不改变架构的情况下将其应用于五个骨干网络，EGNN、PaiNN、Ewald PaiNN、Equiformer V1 和 Equiformer V3，以及 EDM 和 JODO 生成器。• 更好的纯手性和几何有效性。与添加相同数量边的对照相比，LHF 对每个骨干网络都同时提升了纯手性比例和几何有效性。对于 EGNN，纯手性比例从 45.63% 上升到 85.20%，有效性从 11.99% 上升到 70.27%。Equiformer V3 已经具有反射敏感性，但 LHF 仍将其纯手性比例从 78.37% 提高到 85.42%，将其有效性从 48.29% 提高到 90.65%。因此，这些收益超出了仅手性本身。• 使用反射等变骨干网络学习非外消旋对映体比例。以固定右手标架进行条件化消除了反射对称性，同时保持原子与标架联合 proper rotation 下的等变性。在第 4 节的假设下，使用单位标架采样可恢复每个旋转不变可观测量的数据分布。在 Chignolin 上，四个反射等变基线产生几乎外消旋的混合物。使用 LHF 时，所有五个骨干网络在纯手性样本中给出的 L 比例介于 67.3% 和 70.6% 之间，目标为 70%。",
+     "related_nodes": [
+      23
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "papers": [
     {
@@ -1019,5 +1064,5 @@
    ]
   }
  ],
- "updated": "2026-12-01 20:14"
+ "updated": "2026-12-03 02:31"
 }
